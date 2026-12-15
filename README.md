@@ -14,7 +14,7 @@ Student coursework for **CST 438, Software Engineering** (mostly Java and JavaSc
 | `AndroidRepos/inClass/` | Android Studio project from an in-class session: an empty `MainActivity`. |
 | `AndroidRepos/project1_438group/` | Android Studio project for the group project 1: an empty `MainActivity` shell. |
 | `in-classReview/` | Contains only IDE metadata (`.idea` files and an `app.iml`) for `project1_438group`; there is no source code in it. |
-| `groupintro.pdf` | The group introduction document for homework 1. |
+| `groupintro.pdf` | A group introduction document (probably for homework 1, going by the file names). |
 | `hw01_groupIntro.PNG`, `hw01_intro.PNG` | Screenshots for homework 1 (group introduction and personal introduction, going by the file names). |
 | `loginVid.webm` | Demo recording of the `Login` app. |
 
